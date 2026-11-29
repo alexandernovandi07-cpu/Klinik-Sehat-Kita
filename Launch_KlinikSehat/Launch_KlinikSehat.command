@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # ============================================================
-#  Launch_KlinikSehat.sh  (Linux)
+#  Launch_KlinikSehat.sh  (Linux)  /  Launch_KlinikSehat.command  (macOS)
 #  Compile otomatis + menjalankan aplikasi Klinik SehatKita.
 # ============================================================
 JEDA=0.3
 
-# Pindah ke folder induk dari folder launcher ini (tempat src atau KlinikSehatKita.jar berada)
 cd "$(dirname "${BASH_SOURCE[0]:-$0}")/.." || exit 1
+
 
 OS="$(uname -s)"
 [ "$OS" = "Darwin" ] && NAMA_OS="macOS" || NAMA_OS="Linux"

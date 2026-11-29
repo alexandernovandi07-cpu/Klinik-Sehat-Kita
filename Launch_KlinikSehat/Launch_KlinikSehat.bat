@@ -8,11 +8,9 @@ rem  Compile otomatis + menjalankan aplikasi Klinik SehatKita.
 rem ============================================================
 set "JEDA=200"
 
-rem --- Pindah ke folder induk dari folder launcher ini (tempat src atau KlinikSehatKita.jar berada)
 pushd "%~dp0.." >nul 2>&1
 if errorlevel 1 goto :err_folder
 
-rem --- Mode: compile dari folder src kalau ada, kalau tidak ada pakai KlinikSehatKita.jar
 set "MODE=src"
 if exist "src\klinik\MainApp.java" goto :mode_ok
 if not exist "KlinikSehatKita.jar" goto :err_src
