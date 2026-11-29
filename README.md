@@ -9,7 +9,7 @@ Dibuat untuk memenuhi **Final Project Mata Kuliah Pemrograman Berorientasi Objek
 | :--- | :--- | :--- |
 | Alexander Alvin Novandi | L0125002 | Pengembangan Antarmuka dan Integrasi Aplikasi |
 | Na'ila Tsabita Farha | L0125026 | Pengembangan Fitur dan Logika Aplikasi |
-| Ayu Atikah Azhar | L0125127 | Pengembangan Struktur Program dan Pengelolaan Data |
+| Ayu Atikah Azhar | L0125127 | Pengembangan Arsitektur Program, Manajemen Data|
 
 ## Implementasi Materi Perkuliahan (Week 1–14)
 * **OOP Pillars (Week 1–7):** `abstract class Person`, `interface Billable`, Inheritance (`Patient` → `RegulerPatient` & `BPJSPatient`), Encapsulation (`private` fields + Getter/Setter), dan Polymorphism (`calculateTotalBill()` & overloaded `searchPatient()`).
@@ -41,5 +41,14 @@ Aplikasi juga dapat dijalankan secara langsung melalui file launcher yang tersed
 - **Windows:** `Aplikasi_KlinikSehat.bat`
 - **Linux:** `Aplikasi_KlinikSehat.sh`
 - **macOS:** `Apilkasi_KlinikSehat.command`
-  
+
+### 3. Melalui File Aplikasi (.jar)
+
+Aplikasi dapat dijalankan secara langsung menggunakan file `KlinikSehatKita.jar` yang tersedia di folder utama repository.
+
+Jalankan perintah berikut melalui terminal dari root folder repository:
+
+```bash
+java -ea -jar KlinikSehatKita.jar
+
 Pastikan JDK sudah terpasang sebelum menjalankan file launcher.
