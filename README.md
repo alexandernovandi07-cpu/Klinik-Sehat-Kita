@@ -17,43 +17,29 @@ Dibuat untuk memenuhi **Final Project Mata Kuliah Pemrograman Berorientasi Objek
 * **Exception, Java I/O & Multithreading (Week 11–14):** Custom `InvalidPatientDataException`, `assert`, `ObjectOutputStream` (`.ser`), `BufferedWriter` (`.txt`), serta background `Runnable` thread untuk jam real-time dan *synchronized auto-save*.
 
 
-
 ## Cara Menjalankan Aplikasi
 
-Aplikasi dapat dijalankan melalui terminal, file launcher, atau file JAR yang telah disediakan.
+Pastikan **JDK** sudah terpasang, lalu pilih salah satu cara berikut untuk menjalankan aplikasi.
 
 ### 1. Melalui Terminal
 
-Pastikan **JDK** sudah terpasang, lalu jalankan perintah berikut dari root folder repository:
+Jalankan perintah berikut dari root folder repository:
 
 ```bash
 # 1. Compile source code
 mkdir -p out
-javac -encoding UTF-8 -d out src/klinik/*.java
+javac -d out src/klinik/*.java
 
-# 2. Jalankan aplikasi dengan assertion aktif
+# 2. Jalankan aplikasi (dengan assertion aktif)
 java -ea -cp out klinik.MainApp
 ```
 
 ### 2. Melalui File Launcher
 
-Aplikasi dapat dijalankan secara langsung menggunakan file launcher yang tersedia di folder `Launch_KlinikSehat`:
+Aplikasi juga dapat dijalankan secara langsung melalui file launcher yang tersedia di folder utama repository:
 
-- **Windows:** `Launch_KlinikSehat/Launch_KlinikSehat.bat`
-- **Linux:** `Launch_KlinikSehat/Launch_KlinikSehat.sh`
-- **macOS:** `Launch_KlinikSehat/Launch_KlinikSehat.command`
-
-Launcher akan memeriksa ketersediaan Java, melakukan kompilasi otomatis jika source code tersedia, atau menjalankan file JAR jika source code tidak tersedia.
-
-### 3. Melalui File JAR
-
-Aplikasi juga dapat dijalankan langsung menggunakan file `KlinikSehatKita.jar` yang tersedia di root folder repository.
-
-Jalankan perintah berikut melalui terminal:
-
-```bash
-java -ea -jar KlinikSehatKita.jar
-```
-
-Pastikan Java versi 17 atau lebih baru sudah terpasang pada komputer.
-
+- **Windows:** `Aplikasi_KlinikSehat.bat`
+- **Linux:** `Aplikasi_KlinikSehat.sh`
+- **macOS:** `Apilkasi_KlinikSehat.command`
+  
+Pastikan JDK sudah terpasang sebelum menjalankan file launcher.
